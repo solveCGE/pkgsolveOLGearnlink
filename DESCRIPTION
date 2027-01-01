@@ -1,0 +1,13 @@
+Package: pkgsolveOLGearnlink
+Type: Package
+Title: Solves an AK-OLG-model with earnings-pension link for closed economy in R/C++ (slim fixed-size RcppEigen)
+Version: 0.1.0
+Date: 2026-12-30
+Authors@R: 
+    person("Philip", "Schuster", email="schuster.philip@gmail.com", role=c("aut","cre"))
+Description: Solves a simple AK-OLG-model with earnings-pension link (detrended by labor-augmenting productivity growth) for closed economy in R/C++ using RcppEigen
+License: MIT + file LICENSE
+Imports: 
+    Rcpp (>= 1.0.9),
+    rootSolve
+LinkingTo: Rcpp, RcppEigen
